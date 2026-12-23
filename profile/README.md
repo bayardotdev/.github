@@ -33,7 +33,7 @@ curl -N -X POST https://bayar.dev/api/chat -d @prompt.json
 <!-- BENCH:START -->
 <p>
   <a href="https://bayar.dev/benchmarks">
-  <img alt="TTFT p50: 850 ms" src="https://img.shields.io/badge/TTFT%20p50-850%20ms-7ee7ff?style=flat-square&labelColor=0d1117">
+  <img alt="TTFT p50: 854 ms" src="https://img.shields.io/badge/TTFT%20p50-854%20ms-7ee7ff?style=flat-square&labelColor=0d1117">
   <img alt="output p50: 212 tok/s" src="https://img.shields.io/badge/output%20p50-212%20tok%2Fs-a78bfa?style=flat-square&labelColor=0d1117">
   <img alt="success: 100%" src="https://img.shields.io/badge/success-100%25-3fb950?style=flat-square&labelColor=0d1117">
   <img alt="samples: 168" src="https://img.shields.io/badge/samples-168-8b949e?style=flat-square&labelColor=0d1117">
@@ -46,9 +46,9 @@ curl -N -X POST https://bayar.dev/api/chat -d @prompt.json
 ### Latest from the log
 
 <!-- LOG:START -->
+- [My terminal did not know its own site](https://bayar.dev/log/my-terminal-did-not-know-its-own-site) · <sub>Dec 21, 2026</sub>
 - [My projects page said ledger could only read](https://bayar.dev/log/my-projects-page-said-ledger-could-only-read) · <sub>Dec 13, 2026</sub>
 - [Search for a site that has no database](https://bayar.dev/log/search-for-a-site-that-has-no-database) · <sub>Dec 11, 2026</sub>
-- [The page that reports layout shift was the one that shifted](https://bayar.dev/log/the-page-that-reports-layout-shift-was-the-one-that-shifted) · <sub>Dec 3, 2026</sub>
 - [All entries →](https://bayar.dev/log)
 <!-- LOG:END -->
 
