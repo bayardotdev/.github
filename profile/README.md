@@ -7,7 +7,7 @@
 
 # bayar.dev
 
-AI infrastructure you can curl, built in public by [@namchinbayar](https://github.com/namchinbayar).
+AI infrastructure, agent memory and developer tools — built by [Bayar](https://github.com/namchinbayar), founder and student developer.
 
 bayar.dev is the layer between users and the model. Today that is one live streaming endpoint with rate limiting and request validation in front of Claude Haiku 5.5, and every number on the site is measured, not claimed.
 
@@ -51,6 +51,14 @@ curl -N -X POST https://bayar.dev/api/chat -d @prompt.json
 - [Search for a site that has no database](https://bayar.dev/log/search-for-a-site-that-has-no-database) · <sub>Dec 11, 2026</sub>
 - [All entries →](https://bayar.dev/log)
 <!-- LOG:END -->
+
+### Public projects
+
+| Project | Description |
+| --- | --- |
+| [recall](https://github.com/namchinbayar/recall) | Personal knowledge base and agent memory with hybrid search and MCP. |
+| [kiro-workflows](https://github.com/namchinbayar/kiro-workflows) | Reusable GitHub Actions workflows for Kiro-powered pull request reviews. |
+| [starfall-arcade](https://github.com/namchinbayar/starfall-arcade) | A small browser game built with JavaScript and Canvas. |
 
 ### Links
 
