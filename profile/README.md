@@ -33,10 +33,10 @@ curl -N -X POST https://bayar.dev/api/chat -d @prompt.json
 <!-- BENCH:START -->
 <p>
   <a href="https://bayar.dev/benchmarks">
-  <img alt="TTFT p50: 768 ms" src="https://img.shields.io/badge/TTFT%20p50-768%20ms-7ee7ff?style=flat-square&labelColor=0d1117">
-  <img alt="output p50: 211 tok/s" src="https://img.shields.io/badge/output%20p50-211%20tok%2Fs-a78bfa?style=flat-square&labelColor=0d1117">
+  <img alt="TTFT p50: 721 ms" src="https://img.shields.io/badge/TTFT%20p50-721%20ms-7ee7ff?style=flat-square&labelColor=0d1117">
+  <img alt="output p50: 210 tok/s" src="https://img.shields.io/badge/output%20p50-210%20tok%2Fs-a78bfa?style=flat-square&labelColor=0d1117">
   <img alt="success: 100%" src="https://img.shields.io/badge/success-100%25-3fb950?style=flat-square&labelColor=0d1117">
-  <img alt="samples: 168" src="https://img.shields.io/badge/samples-168-8b949e?style=flat-square&labelColor=0d1117">
+  <img alt="samples: 166" src="https://img.shields.io/badge/samples-166-8b949e?style=flat-square&labelColor=0d1117">
   </a>
 </p>
 
